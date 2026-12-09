@@ -26,6 +26,7 @@ scripts/edit.mjs     — local editor for the home copy (`npm run edit`).
 scripts/photos.mjs   — strips location from and shrinks photos/ (`npm run photos`).
 scripts/editor/      — the editor's in-page script and styles.
 .claude/skills/publish/ — tells Claude how to publish on request.
+.claude/skills/cms/     — /cms opens the editor.
 .github/workflows/deploy.yml — builds and deploys to GitHub Pages.
 assets/
   khs-logo.png        — og:image only
@@ -51,7 +52,7 @@ CNAME        — kareemshirazi.com
 
 ## Editing home copy in the browser
 
-`npm run edit` serves the home page at http://localhost:4321 with every heading,
+`npm run edit` (or `/cms` in Claude) serves the home page at http://localhost:4321 with every heading,
 paragraph, philosophy, row title and bullet editable in place. Click an item for
 ↑ / ↓ / Duplicate / Delete (duplicate an item to add a new one); select words and press
 Link (⌘K) to add or change a link. **Save** (⌘S) writes the edited `<main>` back into
